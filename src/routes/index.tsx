@@ -59,7 +59,7 @@ const T = {
     ],
     workTitle: "نتایج منتخب",
     work: [
-      { tag: "فین‌تک و رشد", title: "پرداخت روزمره، ساده‌تر برای میلیون‌ها نفر", metric: "8M → 18M+", metricLabel: "رشد کاربران", body: "با کشف و عرضهٔ خدمات تازه، به رشد کاربران Ayan از ۸ به بیش از ۱۸ میلیون کمک کردم. اپ iOS را هم با تیمی کوچک از صفر راه انداختیم.", focus: "استراتژی محصول · کشف خدمات · تحویل" },
+      { tag: "فین‌تک و رشد", title: "پرداخت روزمره، ساده‌تر برای میلیون‌ها نفر", metric: "8M → +18M", metricLabel: "رشد کاربران", body: "با کشف و عرضهٔ خدمات تازه، به رشد کاربران Ayan از ۸ به بیش از ۱۸ میلیون کمک کردم. اپ iOS را هم با تیمی کوچک از صفر راه انداختیم.", focus: "استراتژی محصول · کشف خدمات · تحویل" },
       { tag: "هوش مصنوعی و تجربهٔ کاربری", title: "کاربر کمتر رها می‌کند، بیشتر به نتیجه می‌رسد", metric: "+32%", metricLabel: "نرخ تکمیل فرایند", body: "با بهبودهای مبتنی بر هوش مصنوعی، نرخ پرش ۲۰٪ کم شد. کنار تیم فنی، دقت جست‌وجو را از ۴۵٪ به ۸۳٪ رساندیم تا کاربر سریع‌تر چیزی را که می‌خواهد پیدا کند.", focus: "تجربهٔ کاربری · آزمایش · همکاری فنی" },
       { tag: "داده و درآمدزایی", title: "تصمیم درآمدی بر پایهٔ داده، نه حدس", metric: "+13%", metricLabel: "نرخ تبدیل", body: "به‌جای انتخاب بر اساس حدس، ایده‌های درآمدزایی را با تست A/B کنار هم سنجیدیم. گزینهٔ برنده نرخ تبدیل را ۱۳٪ بالا برد.", focus: "KPI · تست A/B · تصمیم‌گیری داده‌محور" },
     ],
@@ -121,7 +121,7 @@ const T = {
     ],
     workTitle: "Selected results",
     work: [
-      { tag: "Fintech & growth", title: "Everyday payments, simpler for millions", metric: "8M → 18M+", metricLabel: "User growth", body: "By discovering and launching new services, I helped grow Ayan from 8 to over 18 million users. We also launched the iOS app from scratch with a small team.", focus: "Product strategy · Service discovery · Delivery" },
+      { tag: "Fintech & growth", title: "Everyday payments, simpler for millions", metric: "8M → +18M", metricLabel: "User growth", body: "By discovering and launching new services, I helped grow Ayan from 8 to over 18 million users. We also launched the iOS app from scratch with a small team.", focus: "Product strategy · Service discovery · Delivery" },
       { tag: "AI & user experience", title: "Fewer drop-offs, more people reaching their goal", metric: "+32%", metricLabel: "Completion rate", body: "AI-driven improvements cut bounce rate by 20%. Working with engineering, we raised search accuracy from 45% to 83% so users find what they need faster.", focus: "UX · Experimentation · Engineering collaboration" },
       { tag: "Data & monetization", title: "Revenue decisions based on data, not guesses", metric: "+13%", metricLabel: "Conversion rate", body: "Instead of guessing, we compared monetization ideas with A/B tests. The winning option lifted conversion by 13%.", focus: "KPIs · A/B testing · Data-driven decisions" },
     ],
