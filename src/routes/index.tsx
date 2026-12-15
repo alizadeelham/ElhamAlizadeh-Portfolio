@@ -333,8 +333,8 @@ function Index() {
               <button onClick={copy} className="inline-flex items-center gap-2 rounded-full border border-primary-foreground/30 px-6 py-3 text-sm font-medium transition-colors hover:bg-primary-foreground/10">
                 {copied ? <Check className="size-4" /> : <Copy className="size-4" />} {copied ? t.copied : t.copyEmail}
               </button>
-              <a href={LINKEDIN} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full border border-primary-foreground/30 px-6 py-3 text-sm font-medium transition-colors hover:bg-primary-foreground/10">
-                <Linkedin className="size-4" /> {t.linkedin}
+              <a href={LINKEDIN} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full bg-primary-foreground px-6 py-3 text-sm font-medium text-primary transition-opacity hover:opacity-90">
+                <Linkedin className="size-4 text-linkedin" /> {t.linkedin}
               </a>
             </div>
             <p dir="ltr" className="mt-6 text-sm opacity-70">{EMAIL}</p>
