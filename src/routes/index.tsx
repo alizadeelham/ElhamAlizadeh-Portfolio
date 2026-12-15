@@ -50,7 +50,7 @@ const T = {
       { v: "+۱۳٪", l: "نرخ تبدیل" },
     ],
     aboutTitle: "دربارهٔ من",
-    about1: ["کارم را با بانکداری سازمانی در ", "Rayan Pardaz Kavosh", " شروع کردم و از همکار مالک محصول به مالک محصول رسیدم. امروز در ", "Ayan", " مدیر محصولم و خدمات پرداخت و استعلام را برای میلیون‌ها کاربر می‌سازم."],
+    about1: ["کارم را با بانکداری سازمانی در ", "Rayan Pardaz Kavosh", " شروع کردم و از دستیار مالک محصول به مالک محصول رسیدم. امروز در ", "Ayan", " مدیر محصولم و خدمات پرداخت و استعلام را برای میلیون‌ها کاربر می‌سازم."],
     about2: "مهندسی صنایع به من یاد داد مسئلهٔ پیچیده را به قدم‌های روشن بشکنم. بیشترین انرژی‌ام را جایی می‌گذارم که هوش مصنوعی و تجربهٔ کاربری خوب، کار روزمرهٔ مردم را واقعاً ساده‌تر کند.",
     experience: [
       { role: "مدیر محصول", org: "Ayan", d: "خدمات پرداخت و استعلام برای میلیون‌ها کاربر" },
@@ -112,7 +112,7 @@ const T = {
       { v: "+13%", l: "Conversion rate" },
     ],
     aboutTitle: "About me",
-    about1: ["I started in enterprise banking at ", "Rayan Pardaz Kavosh", ", growing from associate product owner to product owner. Today I'm a product manager at ", "Ayan", ", building payment and inquiry services for millions of users."],
+    about1: ["I started in enterprise banking at ", "Rayan Pardaz Kavosh", ", growing from assistant product owner to product owner. Today I'm a product manager at ", "Ayan", ", building payment and inquiry services for millions of users."],
     about2: "Industrial engineering taught me to break complex problems into clear steps. I put most of my energy where AI and good UX genuinely make people's everyday tasks simpler.",
     experience: [
       { role: "Product Manager", org: "Ayan", d: "Payment and inquiry services for millions of users" },
